@@ -1,0 +1,10 @@
+/* Our Jamaah design tokens. Every Our Jamaah site imports this file. */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@800&family=Figtree:wght@400;500;700&display=swap");
+
+:root {
+  --oj-navy: #1f3461;
+  --oj-cream: #fdf9ef;
+  --oj-gold: #c8963e;
+  --oj-font-display: "Nunito", ui-rounded, system-ui, sans-serif; /* logo and headings, weight 800 */
+  --oj-font-body: "Figtree", system-ui, sans-serif; /* everything else */
+}
