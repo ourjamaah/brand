@@ -1,0 +1,29 @@
+# Accounts
+
+Every public place Our Jamaah has, in one list. Public links and roles only: passwords,
+recovery codes and personal emails go in the password manager, never here.
+
+Each account should have at least two admins so no one person can lose it.
+
+| Platform | Handle | Link | Status | Managed by |
+| --- | --- | --- | --- | --- |
+| Website | ourjamaah.org | https://ourjamaah.org | Planned | Owner |
+| Masjids directory | masjids.ourjamaah.org | https://masjids.ourjamaah.org | Live | Owner |
+| GitHub | ourjamaah | https://github.com/ourjamaah | Active | Owner |
+| YouTube | @ourjamaah | https://www.youtube.com/channel/UCw7ZJOSz1GuYbRGKBu2tFfw | Renaming to Our Jamaah | Owner |
+| Facebook group | | | To create or link | |
+| Facebook page | | | To claim | |
+| Instagram | ourjamaah | | To check and claim | |
+| WhatsApp channel | | | To create | |
+| Email | @ourjamaah.org | | To set up | |
+
+## Domains
+
+| Domain | Use |
+| --- | --- |
+| ourjamaah.org | Main domain |
+| ourjamaah.com | Redirects to ourjamaah.org |
+
+## Updating this file
+
+Add a row when an account is created, and change its status when it goes live or closes.
