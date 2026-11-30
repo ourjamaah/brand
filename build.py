@@ -19,7 +19,7 @@ from PIL import Image
 ROOT = Path(__file__).parent
 OUT = ROOT / "dist"
 NAVY, CREAM, GOLD = "#1f3461", "#fdf9ef", "#c8963e"
-NAME, MISSION = "Our Jamaah", "Helping Tampa Bay Muslims find their jamaah."
+NAME, MISSION = "Our Jamaah", "Bringing Muslims together, one jamaah at a time."
 
 
 def symbol(ink, gold, x=0, y=0, size=64):

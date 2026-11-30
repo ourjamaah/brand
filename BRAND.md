@@ -53,6 +53,7 @@ Each logo comes in `color` (on cream or white), `reverse` (on navy), `black` and
 ## Name and voice
 
 - Written "Our Jamaah": capital O and J, one space, no apostrophe.
-- Mission: "Helping Tampa Bay Muslims find their jamaah."
+- Mission: "Bringing Muslims together, one jamaah at a time." Not limited to Tampa Bay; that is where it started.
+- Scope: community tools, dawah tabling, printables, resources and masjid news.
 - Voice: warm and plain, like a neighbour telling you when Jumu'ah is.
 - One master brand: every tool is "Our Jamaah" plus a plain name (for example, Masjids).

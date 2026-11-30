@@ -4,28 +4,24 @@ Use these exactly, so every profile says the same thing. Change them here first.
 
 ## Mission (one line)
 
-Helping Tampa Bay Muslims find their jamaah.
+Bringing Muslims together, one jamaah at a time.
 
 ## Short bio (160 characters or less: Instagram, X, WhatsApp, GitHub)
 
-Community tools for Tampa Bay Muslims: masjid prayer times, Jumu'ah and more. Run by volunteers. ourjamaah.org
+Bringing Muslims together, one jamaah at a time. Community tools, dawah, printables and more. Run by volunteers, starting in Tampa Bay.
 
 ## About (one paragraph: websites, Facebook)
 
-Our Jamaah is a volunteer-run project that helps Muslims in Tampa Bay get to the masjid and pray
-together. We start with the basics: where the masjids are, and when the jamaah prays, checked against
-each masjid's own announcements. More community tools will follow, built with the people who use them.
+Our Jamaah is a volunteer-run project that brings Muslims together. We build community tools, run
+dawah tables, make printables and resources, and share what's happening at local masjids. We started
+in Tampa Bay with a directory of masjids and prayer times, and we're growing with the people who join us.
 
 ## YouTube channel description
 
-Our Jamaah helps Muslims in Tampa Bay find their jamaah: the masjids near you, when they pray, and
-where Jumu'ah is.
+Our Jamaah brings Muslims together, one jamaah at a time. We're a volunteer-run community project: we build tools, run dawah tables, make printables and resources, and share what's happening at local masjids. We started in Tampa Bay and we're growing.
 
-On this channel: updates from our community tools, how-to guides for the masjid directory, and news
-from Tampa Bay masjids.
+On this channel: community updates, dawah, how-to guides, and stories from our community.
 
-Our Jamaah is run by volunteers from the community. If you'd like to help, or you run a masjid and
-want your times listed, get in touch through the website.
+Want to help or get involved? We'd love to hear from you.
 
 🕌 Masjids and prayer times: https://masjids.ourjamaah.org
-🌐 Website: https://ourjamaah.org
