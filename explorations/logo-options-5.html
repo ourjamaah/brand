@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Jamaah logos 5</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#1f3461; --paper:#fdf9ef; --accent:#c8963e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Outfit,system-ui,sans-serif; background:#ebe8e1; color:#222; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; } p.lead { margin:0 0 20px; color:#555; }
+  .opt { background:#fff; border-radius:16px; padding:20px; margin-bottom:20px; }
+  .opt h2 { margin:0 0 2px; font-size:18px; } .why { margin:0 0 16px; color:#666; font-size:14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; }
+  .tile { border-radius:12px; min-height:170px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; font-size:12px; color:#777; background:#f4f2ec; position:relative; overflow:hidden; }
+  .tile small { position:absolute; bottom:8px; }
+  .word { font-weight:600; font-size:24px; color:var(--ink); white-space:nowrap; }
+  .shirt, .cap, .sticker, .avatar { display:grid; place-items:center; }
+  .avatar { width:96px; height:96px; border-radius:50%; background:var(--ink); color:var(--paper); }
+  .sticker { width:110px; height:110px; border-radius:50%; background:var(--paper); color:var(--ink); box-shadow:0 0 0 5px #fff, 0 3px 10px #0003; }
+  .ink { color:var(--ink); } .paper { color:var(--paper); }
+  .a { fill:var(--acc,#c8963e); }
+  .tile:first-child { grid-column:span 2; }
+  .mono { --acc:#111; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="og" viewBox="0 0 64 64"><g fill="currentColor"><circle cx="32" cy="8" r="5.8"/><circle cx="48.97" cy="15.03" r="5.8"/><circle cx="56" cy="32" r="5.8"/><circle cx="48.97" cy="48.97" r="5.8"/><circle cx="15.03" cy="48.97" r="5.8"/><circle cx="8" cy="32" r="5.8"/><circle cx="15.03" cy="15.03" r="5.8"/><rect x="24.5" y="24.5" width="15" height="15" rx="4.5"/></g></symbol>
+  <symbol id="rg" viewBox="0 0 64 64"><g fill="currentColor"><g id="cap"><rect x="27.5" y="3" width="9" height="14" rx="4.5"/></g><use href="#cap" transform="rotate(45 32 32)"/><use href="#cap" transform="rotate(90 32 32)"/><use href="#cap" transform="rotate(135 32 32)"/><use href="#cap" transform="rotate(225 32 32)"/><use href="#cap" transform="rotate(270 32 32)"/><use href="#cap" transform="rotate(315 32 32)"/><rect x="25" y="25" width="14" height="14" rx="4"/></g></symbol>
+  <symbol id="oa" viewBox="0 0 64 64"><use href="#og"/><circle class="a" cx="32" cy="56" r="5.8"/></symbol>
+  <symbol id="ra" viewBox="0 0 64 64"><use href="#rg"/><rect class="a" x="27.5" y="47" width="9" height="14" rx="4.5"/></symbol>
+</svg>
+
+<h1>Our Jamaah: the open place in the row</h1>
+<p class="lead">O and R with the place in front left open, or filled in gold (the person joining the row). Each one shown on a shirt, a cap, a sticker, the avatar, a favicon and in one colour.</p>
+<main id="opts"></main>
+
+<template id="tpl">
+  <section class="opt"><h2></h2><p class="why"></p>
+    <div class="grid">
+      <div class="tile" style="background:#fff"><div style="display:flex;gap:10px;align-items:center"><svg class="ink" width="48" height="48"><use/></svg><span class="word">Our Jamaah</span></div><small>Lockup</small></div>
+      <div class="tile"><svg viewBox="0 0 120 120" width="140" height="140"><path d="M38 14 22 20 6 40l14 12 8-6v62h64V46l8 6 14-12-16-20-16-6c-4 8-12 12-22 12S42 22 38 14z" fill="var(--ink)"/><svg x="70" y="40" width="20" height="20" class="paper"><use/></svg></svg><small>Shirt chest, ~3 in</small></div>
+      <div class="tile"><svg viewBox="0 0 120 90" width="150" height="112"><path d="M12 62C12 30 34 12 60 12s48 18 48 50z" fill="var(--paper)" stroke="#d8d2c4"/><path d="M6 62h108c0 8-20 12-54 12S6 70 6 62z" fill="#e7e1d3"/><svg x="46" y="30" width="28" height="28" class="ink"><use/></svg></svg><small>Cap, embroidered</small></div>
+      <div class="tile"><div class="sticker"><svg width="80" height="80"><use/></svg></div><small>Sticker</small></div>
+      <div class="tile"><div class="avatar"><svg width="60" height="60"><use/></svg></div><small>YouTube / WhatsApp</small></div>
+      <div class="tile" style="background:#fff"><div style="display:flex;gap:10px;align-items:end"><svg class="ink" width="16" height="16"><use/></svg><svg class="ink" width="32" height="32"><use/></svg></div><small>16 · 32 px</small></div>
+      <div class="tile mono" style="background:#fff;color:#111"><svg width="60" height="60"><use/></svg><small>One colour (print)</small></div>
+    </div>
+  </section>
+</template>
+<script>
+const opts=[
+  ['og','O · open place','Seven people and one empty place in front: there is room for you.'],
+  ['oa','O · the one joining','The front place filled in gold: the newest person joining the row. In one colour it becomes a full ring.'],
+  ['rg','R · open place','The soft ring with the front place open.'],
+  ['ra','R · the one joining','The soft ring, with the person joining in gold.'],
+];
+const tpl=document.getElementById('tpl');
+for(const [id,n,w] of opts){const c=tpl.content.cloneNode(true);c.querySelector('h2').textContent=n;c.querySelector('.why').textContent=w;c.querySelectorAll('use').forEach(u=>u.setAttribute('href','#'+id));document.getElementById('opts').append(c);}
+</script>
+</body>
+</html>
