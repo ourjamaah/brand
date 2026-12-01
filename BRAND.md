@@ -11,7 +11,6 @@ gold person becomes the same colour as the rest, so the ring is complete.
 
 Explorations that led here are in `explorations/`.
 
-To do: show the symbol to a local imam before final release.
 
 ## Colours
 

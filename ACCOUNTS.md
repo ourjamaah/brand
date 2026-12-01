@@ -10,7 +10,7 @@ Each account should have at least two admins so no one person can lose it.
 | Website | ourjamaah.org | https://ourjamaah.org (code: https://github.com/ourjamaah/ourjamaah.org) | Planned | Owner |
 | Masjids directory | masjids.ourjamaah.org | https://masjids.ourjamaah.org | Live | Owner |
 | GitHub | ourjamaah | https://github.com/ourjamaah | Active | Owner |
-| YouTube | @ourjamaah | https://www.youtube.com/@ourjamaah | Handle claimed; rebrand in progress | Owner |
+| YouTube | @ourjamaah | https://www.youtube.com/@ourjamaah | Active | Owner |
 | Facebook group | | | To create or link | |
 | Facebook page | | | To claim | |
 | Instagram | ourjamaah | | To check and claim | |
