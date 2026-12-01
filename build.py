@@ -106,6 +106,12 @@ def main():
             + f'<path fill="{CREAM}" transform="translate({80 - wx0} {32 - wy0 - wh / 2})" d="{word}"/></g></g>'
             + f'<path fill="{CREAM}" opacity=".85" transform="translate({(2560 - (mx1 - mx0)) / 2 - mx0} {720 + 32 * s + 30})" d="{m}"/>')
     write("youtube-banner", svg_doc(2560, 1440, body, NAVY), (2560,))
+    # GitHub organization profile README banner (1280x320).
+    s, lw = 1.9, (64 + 16 + ww) * 1.9
+    body = (f'<g transform="translate({(1280 - lw) / 2} 70) scale({s})">' + symbol(CREAM, GOLD)
+            + f'<path fill="{CREAM}" transform="translate({80 - wx0} {32 - wy0 - wh / 2})" d="{word}"/></g>'
+            + f'<path fill="{CREAM}" opacity=".85" transform="translate({(1280 - (mx1 - mx0) * .8) / 2 - mx0 * .8} 255) scale(.8)" d="{m}"/>')
+    write("github-banner", svg_doc(1280, 320, body, NAVY), (1280,))
     write("youtube-watermark", svg_doc(150, 150, symbol("#fff", "#fff", 15, 15, 120)), (150,))
     print(f"wrote {len(list(OUT.iterdir()))} files to {OUT}")
 

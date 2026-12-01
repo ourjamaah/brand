@@ -39,6 +39,7 @@ converted to outlines, so no file needs a font installed.
 | `symbol-*` | Avatars, stamps, small spaces |
 | `icon.svg`, `icon-*.png`, `favicon.ico` | Favicon (16–48), Apple touch icon (180), web app (192, 512) |
 | `og-image-1200.png` | Link previews |
+| `github-banner-1280.png` | GitHub organization profile banner (avatar: `youtube-avatar-800.png`) |
 | `youtube-avatar-800.png`, `youtube-banner-2560.png`, `youtube-watermark-150.png` | YouTube channel |
 
 Each logo comes in `color` (on cream or white), `reverse` (on navy), `black` and `white` (one-colour print).
