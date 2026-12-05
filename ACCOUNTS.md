@@ -16,7 +16,7 @@ Each account should have at least two admins so no one person can lose it.
 | Facebook page | | | To claim | |
 | Instagram | ourjamaah | | To check and claim | |
 | WhatsApp channel | | | To create | |
-| Email | @ourjamaah.org | | To set up | |
+| Email | salam@ourjamaah.org | mailto:salam@ourjamaah.org (any address at the domain reaches it) | Active | Owner (Fastmail) |
 
 ## Domains
 
